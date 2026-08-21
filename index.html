@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelExplorer - Recommendation Engine</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header Navbar -->
+    <header class="main-header">
+        <div class="logo">
+            <i class="fa-solid fa-plane-departure"></i>
+            <span>Travel</span>Explorer
+        </div>
+
+        <nav class="nav-links">
+            <a href="#home" class="active"><i class="fa-solid fa-house"></i> Home</a>
+            <a href="#about"><i class="fa-solid fa-circle-info"></i> About Us</a>
+            <a href="#contact"><i class="fa-solid fa-envelope"></i> Contact Us</a>
+        </nav>
+
+        <!-- Search Bar Header -->
+        <div class="header-search">
+            <div class="input-wrapper">
+                <i class="fa-solid fa-search"></i>
+                <input type="text" id="searchInput" placeholder="Search (e.g. beach, temple, japan)...">
+            </div>
+            <button id="btnSearch" class="btn btn-primary">Search</button>
+            <button id="btnReset" class="btn btn-secondary">Clear</button>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="main-container">
+
+        <!-- Hero Welcome Banner -->
+        <section id="home" class="hero-banner">
+            <div class="hero-content">
+                <h1>EXPLORE YOUR NEXT DESTINATION</h1>
+                <p>Plan your dream getaway. Discover exotic beaches, timeless temples, and vibrant cities worldwide.</p>
+            </div>
+        </section>
+
+        <!-- Dynamic Search Results Section -->
+        <section class="results-section">
+            <div id="resultContainer" class="results-grid">
+                <!-- Recommendations will dynamically render here -->
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about" class="content-section">
+            <div class="section-title">
+                <h2><i class="fa-solid fa-users"></i> About Us</h2>
+                <p>Learn more about our platform and mission</p>
+            </div>
+            <div class="info-card">
+                <p>Welcome to <strong>TravelExplorer</strong>! We are dedicated to providing you with the best travel recommendations tailored to your preferences. Whether you are looking for serene beaches, historic temples, or vibrant cities, our platform helps you discover your ideal destination effortlessly.</p>
+            </div>
+        </section>
+
+        <!-- Contact Us Section -->
+        <section id="contact" class="content-section">
+            <div class="section-title">
+                <h2><i class="fa-solid fa-paper-plane"></i> Contact Us</h2>
+                <p>Get in touch with our team</p>
+            </div>
+            <div class="info-card">
+                <form id="contactForm" class="styled-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Name</label>
+                            <input type="text" id="name" placeholder="Enter your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Email</label>
+                            <input type="email" id="email" placeholder="Enter your email" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Message</label>
+                        <textarea id="message" rows="4" placeholder="How can we help you?" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-submit">Send Message</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="travel_recommendation.js"></script>
+</body>
+</html>

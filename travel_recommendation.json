@@ -1,0 +1,31 @@
+{
+    "countries": [
+      {
+        "id": 1,
+        "name": "Australia",
+        "cities": [
+          {
+            "name": "Sydney, Australia",
+            "imageUrl": "https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9",
+            "description": "A vibrant city known for its iconic Opera House and beautiful beaches."
+          }
+        ]
+      }
+    ],
+    "temples": [
+      {
+        "id": 1,
+        "name": "Angkor Wat, Cambodia",
+        "imageUrl": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
+        "description": "A massive monument complex and temple city located in northwestern Cambodia."
+      }
+    ],
+    "beaches": [
+      {
+        "id": 1,
+        "name": "Bora Bora, French Polynesia",
+        "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+        "description": "Famous for its luxury resorts, turquoise waters, and coral reefs."
+      }
+    ]
+  }
